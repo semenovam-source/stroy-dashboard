@@ -1,0 +1,32 @@
+{
+  "name": "project-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "dev": "concurrently \"node --no-warnings --watch server/index.js\" \"vite --host 0.0.0.0\"",
+    "build": "vite build",
+    "start": "NODE_ENV=production node --no-warnings server/index.js",
+    "import:folder": "node --no-warnings server/import-folder.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "multer": "^2.2.0",
+    "recharts": "^3.9.2",
+    "vite": "^6.0.3"
+  },
+  "devDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  }
+}
